@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://malvinlfrantzen-cpu.github.io/neon-arena-star/sitemap.xml
