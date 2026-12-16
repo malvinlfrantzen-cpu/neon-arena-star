@@ -4,9 +4,11 @@ A browser-based first-person monster survival game. Play with WASD, Space, mouse
 
 ## Play
 
-After GitHub Pages is enabled, the game will be available at:
+After GitHub Pages is enabled and the deployment workflow succeeds, the game will be available at:
 
 <https://malvinlfrantzen-cpu.github.io/neon-arena-star/>
+
+To enable it, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then run the **Deploy to GitHub Pages** workflow from the Actions tab. Later pushes to `main` deploy automatically.
 
 ## Run locally
 
